@@ -1,0 +1,24 @@
+# Reading order. A chapter folder per unindented line, its sections indented beneath.
+origins
+  light-in-lumps
+  matter-in-waves
+  one-dot-at-a-time
+  velocity-first
+  two-equations
+toolkit
+  motion
+  waves
+  complex-numbers
+  derivatives-and-fields
+  flow-and-continuity
+one-particle
+  plane-waves
+  gaussian-packet
+  standing-still
+  hard-velocities
+  equilibrium
+slits-and-surroundings
+  two-slits
+  barriers
+  watching-a-slit
+  a-wave-of-its-own

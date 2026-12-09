@@ -1,0 +1,25 @@
+{
+  "name": "bohmian-mechanics",
+  "version": "0.1.0",
+  "description": "Source and build for the Bohmian mechanics textbook site",
+  "scripts": {
+    "build": "node src/build.js",
+    "serve": "node src/serve.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jostylr/bohmian-mechanics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jostylr/bohmian-mechanics/issues"
+  },
+  "homepage": "https://github.com/jostylr/bohmian-mechanics#readme",
+  "devDependencies": {
+    "katex": "^0.19.1",
+    "markdown-it": "^15.0.3",
+    "markdown-it-attrs": "^5.0.1",
+    "markdown-it-container": "^4.0.0",
+    "minisearch": "^7.2.0"
+  },
+  "private": true
+}
