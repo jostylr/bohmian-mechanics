@@ -1,5 +1,5 @@
 // A plane wave psi = exp(i(kx - wt)) with w = k^2/2 (hbar = m = 1), shown as phase
-// colour, with its real part drawn underneath and a particle moving at v = k.
+// color, with its real part drawn underneath and a particle moving at v = k.
 // Option: k (starting wave number).
 BM.viz(function (stage, opts, figure) {
   var k = opts.k || 2, L = 12, t = 0, x = 1, C = BM.colors;

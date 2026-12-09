@@ -1,4 +1,4 @@
-// A free Gaussian packet (hbar = m = 1): height shows |psi|, colour shows the phase,
+// A free Gaussian packet (hbar = m = 1): height shows |psi|, color shows the phase,
 // and the dots are particles started at evenly spaced probability positions.
 // Option: k (starting value of the packet's wave number k0).
 BM.viz(function (stage, opts, figure) {

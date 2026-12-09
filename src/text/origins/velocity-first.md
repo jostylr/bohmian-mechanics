@@ -21,9 +21,9 @@ $$
 \psi(q,t) = e^{i(k\cdot q - \omega t)} .
 $$
 
-In words: at each point $q$ and time $t$ the wave has size one and a phase, an angle, that advances steadily as you move along the direction $k$ and steadily as time passes. In the picture, colour shows the phase.
+In words: at each point $q$ and time $t$ the wave has size one and a phase, an angle, that advances steadily as you move along the direction $k$ and steadily as time passes. In the picture, color shows the phase.
 
-![A plane wave. Colour shows the phase, the curve underneath shows the real part, and the dot is a particle guided by the wave. A larger wave number means tighter stripes and a faster particle.](viz/plane-wave.js){k=2}
+![A plane wave. Color shows the phase, the curve underneath shows the real part, and the dot is a particle guided by the wave. A larger wave number means tighter stripes and a faster particle.](viz/plane-wave.js){k=2}
 
 The first relation says that a particle guided by this wave has momentum $\hbar k$, so its velocity is $v = \hbar k/m$. To make that a rule about the wave, we need a way to read $k$ off $\psi$ itself. Differentiating does it. The gradient of the plane wave is the same wave multiplied by $ik$, so
 

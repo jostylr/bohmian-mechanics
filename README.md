@@ -27,7 +27,7 @@ src/
       index.md        chapter overview (the list of sections is added automatically)
       <section>.md    one page per section
   viz/
-    bm.js             shared library for visualizations (colours, canvas, animation, sliders)
+    bm.js             shared library for visualizations (colors, canvas, animation, sliders)
     <name>.js         one file per visualization
   theme/              style.css and site.js (contents panel, search)
   images/             ordinary images, if any
@@ -100,7 +100,7 @@ BM.viz(function (stage, opts, figure) {
 });
 ```
 
-Scripts load only when their figure nears the screen. Complex values are always coloured with `BM.hue(phase)` or `BM.phaseColor(re, im, strength)`, so every picture in the book reads the same way: hue is phase, strength of colour is size.
+Scripts load only when their figure nears the screen. Complex values are always colored with `BM.hue(phase)` or `BM.phaseColor(re, im, strength)`, so every picture in the book reads the same way: hue is phase, strength of color is size.
 
 ## Publishing
 

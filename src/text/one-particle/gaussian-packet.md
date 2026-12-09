@@ -6,9 +6,9 @@ status: draft
 
 A plane wave fills all of space. A more realistic wave is a packet: large in one region and fading away outside it. The Gaussian packet is the one such wave for which everything can be computed by hand.
 
-![A free Gaussian packet. Height shows the size of the wave, colour shows its phase, and the dots are particles carried by it. Set the wave number to zero to watch pure spreading.](viz/gaussian-packet.js){k=2}
+![A free Gaussian packet. Height shows the size of the wave, color shows its phase, and the dots are particles carried by it. Set the wave number to zero to watch pure spreading.](viz/gaussian-packet.js){k=2}
 
-Two things happen at once. The packet travels, and the particles travel with it. The packet also spreads, and the particles spread with it: those ahead of the centre pull further ahead, and those behind fall further behind.
+Two things happen at once. The packet travels, and the particles travel with it. The packet also spreads, and the particles spread with it: those ahead of the center pull further ahead, and those behind fall further behind.
 
 :::: explore
 In units with $\hbar = m = 1$, a packet of initial width $\sigma_0$ at rest has
@@ -46,7 +46,7 @@ $$
 x(t) = x_0\,\sqrt{1 + t^2/\tau^2} .
 $$
 
-Every particle moves away from the centre, in proportion to how far out it started. A particle at the centre stays put.
+Every particle moves away from the center, in proportion to how far out it started. A particle at the center stays put.
 :::
 ::::
 

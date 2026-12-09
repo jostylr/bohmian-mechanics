@@ -1,5 +1,5 @@
-// The colour convention for complex numbers used throughout the book: hue shows the
-// phase and strength of colour shows the size. Move the pointer over the disc to read a value.
+// The color convention for complex numbers used throughout the book: hue shows the
+// phase and strength of color shows the size. Move the pointer over the disc to read a value.
 BM.viz(function (stage, opts, figure) {
   var C = BM.colors, disc = document.createElement('canvas'), geo = null, z = { re: 0.6, im: 0.45 };
   var view = BM.canvas(stage, 2, function (ctx, w, h) {

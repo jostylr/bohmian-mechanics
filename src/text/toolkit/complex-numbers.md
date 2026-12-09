@@ -1,6 +1,6 @@
 ---
-title: Complex numbers and their colours
-description: Size and phase, and the colour convention used for every wave function in the book.
+title: Complex numbers and their colors
+description: Size and phase, and the color convention used for every wave function in the book.
 status: draft
 ---
 
@@ -10,10 +10,10 @@ The second way is the useful one for us. The guiding equation only cares about h
 
 Every picture of a wave function in this book uses one convention:
 
-- **Hue shows the phase.** Phase zero is red, and the hue runs once round the colour wheel as the phase runs from $0$ to $2\pi$.
-- **Strength of colour shows the size.** Where the wave is small, the colour fades into the page.
+- **Hue shows the phase.** Phase zero is red, and the hue runs once round the color wheel as the phase runs from $0$ to $2\pi$.
+- **Strength of color shows the size.** Where the wave is small, the color fades into the page.
 
-![The colour wheel for complex numbers. Move the pointer over the disc to pick a number and read its size and phase.](viz/phase-wheel.js)
+![The color wheel for complex numbers. Move the pointer over the disc to pick a number and read its size and phase.](viz/phase-wheel.js)
 
 Planned for this section:
 

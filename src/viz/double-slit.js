@@ -1,7 +1,7 @@
 // Two-slit picture: the wave passes through both slits, each particle through one,
 // and the wave guides the particle. Units with hbar = m = 1.
 //
-// The wave behind the wall is modelled as two Gaussian packets of width s0 centred on
+// The wave behind the wall is modeled as two Gaussian packets of width s0 centered on
 // the slits at x = +a and x = -a, spreading freely. Time runs left to right.
 BM.viz(function (stage, opts, figure) {
   var a = 1, s0 = 0.1, tau = 2 * s0 * s0, T = 0.5, X = 4.4;

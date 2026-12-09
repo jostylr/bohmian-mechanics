@@ -8,7 +8,7 @@ Hot bodies and ejected electrons show light trading energy in packets, with $E =
 
 Planned for this section:
 
-- The colour of hot bodies and Planck's packets of energy
+- The color of hot bodies and Planck's packets of energy
 - The photoelectric effect: energy per electron set by frequency, not brightness
 - Compton scattering: light carries momentum as well
 - The first relation: $E = \hbar\omega$

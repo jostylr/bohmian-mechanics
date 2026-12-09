@@ -1,5 +1,5 @@
 ---
-title: Barriers and tunnelling
+title: Barriers and tunneling
 description: A packet meets a wall: some particles go through, the rest turn back.
 status: draft
 ---

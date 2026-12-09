@@ -46,12 +46,12 @@ window.BM = (function () {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
-  // ----- colours -----
+  // ----- colors -----
   BM.colors = { paper: [255, 253, 249], ink: [46, 40, 35], accent: [176, 83, 44], gold: [201, 151, 63], line: [228, 216, 198], soft: [107, 96, 88] };
   BM.css = function (c, a) { return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + (a === undefined ? 1 : a) + ')'; };
 
   // The book's one convention for complex numbers: hue shows the phase, strength of
-  // colour shows the size. Phase 0 is red, and the hue runs smoothly once round the wheel.
+  // color shows the size. Phase 0 is red, and the hue runs smoothly once round the wheel.
   BM.hue = function (phase) {
     var t = phase, k = 2.0943951023931953;
     return [
@@ -60,7 +60,7 @@ window.BM = (function () {
       Math.round(238 * (0.56 + 0.44 * Math.cos(t - 2 * k))),
     ];
   };
-  // Colour of the complex number re + i im; `strength` in [0,1] fades it into the page.
+  // Color of the complex number re + i im; `strength` in [0,1] fades it into the page.
   BM.phaseColor = function (re, im, strength) {
     var c = BM.hue(Math.atan2(im, re)), p = BM.colors.paper, s = Math.max(0, Math.min(1, strength));
     return [Math.round(p[0] + (c[0] - p[0]) * s), Math.round(p[1] + (c[1] - p[1]) * s), Math.round(p[2] + (c[2] - p[2]) * s)];
@@ -88,7 +88,7 @@ window.BM = (function () {
   };
 
   // ----- animation that only runs while visible -----
-  // frame(dt, t) with times in seconds. Honours the reduced-motion setting by drawing one frame.
+  // frame(dt, t) with times in seconds. Honors the reduced-motion setting by drawing one frame.
   BM.loop = function (el, frame) {
     var visible = false, last = null, t = 0, id = null;
     var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
