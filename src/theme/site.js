@@ -1,4 +1,4 @@
-// Site behaviour: table of contents controls and search. No dependencies at load time.
+// Site behavior: table of contents controls and search. No dependencies at load time.
 (function () {
   var root = document.documentElement.getAttribute('data-root') || '';
   var store = {
